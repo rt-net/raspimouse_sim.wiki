@@ -6,7 +6,7 @@ Simulatorの準備を行います。
 Gazeboを使用しますのでUbuntu 64bitが動作するコンピュータ上で実行してください。
 
 参考までに動作確認に使用したマシンのスペックは以下の通りです。
-![](http://products.rt-net.jp/micromouse/wp-content/uploads/sites/3/2016/09/Screenshot-from-2016-09-12-163420.png)
+![](./wiki/images/Screenshot-from-2016-09-12-163420.png)
 
 * RAM : 15.6 GiB
 * Processor : Intel Core i7-4710MQ CPU @2.50GHz x8

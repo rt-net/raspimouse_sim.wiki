@@ -7,7 +7,7 @@ Raspberry Pi MouseはメインボードにRaspberry Piを使った左右独立�
 Raspbian、Ubuntu等で動作します。
 ROSの入門機としてもご利用いただけます。
 
-![](http://www.rt-net.jp/wp-content/uploads/2015/08/DSC_0025.png)
+![](./wiki/images/raspimouse.png)
 
 ### 特徴
 
