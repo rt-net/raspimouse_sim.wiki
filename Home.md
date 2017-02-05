@@ -57,4 +57,4 @@ GazeboでRaspberry Pi Mouseをシミュレーションするためのセット�
 
 ## トラブルシューティングガイド
 
-* [ROSのトラブルシューティング](trubleshooting-ros)
+* [ROSのトラブルシューティング](troubleshooting-ros)
