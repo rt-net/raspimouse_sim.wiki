@@ -2,6 +2,8 @@
 
 GazeboでRaspberry Pi Mouseをシミュレーションするためのセットアップ方法
 
+__Ubuntu 16.04を使用している場合は[Gazebo用Raspberry Pi Mouseのセットアップ(Xenial)](preparation-gazebo-xenial)をご覧ください。__
+
 ## 概要
 
 Gazebo上でRaspberry Pi Mouseをシミュレートできるようにするため、以下のソフトウェアをインストールします。
