@@ -32,7 +32,7 @@ Gazebo上でRaspberry Pi Mouseをシミュレートできるようにするた�
 ```
 sudo apt-get update
 sudo apt-get install -y curl
-bash -c "$(curl -SsfL https://git.io/ros-indigo-desktop)"
+bash -c "$(curl -SsfL https://git.io/ros-kinetic-desktop)"
 source ~/.bashrc
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/
@@ -72,7 +72,7 @@ bash -c "$(curl -SsfL https://git.io/ros-kinetic-desktop)"
 *******************************
 ```
 
-ROSのインストールについて詳しく調べたい場合は[ROS Wiki](http://wiki.ros.org/indigo/Installation/Ubuntu)をご覧ください。
+ROSのインストールについて詳しく調べたい場合は[ROS Wiki](http://wiki.ros.org/kinetic/Installation/Ubuntu)をご覧ください。
 
 このインストーラを使ってapt-getでインストールするパッケージは以下の通りです。
 
