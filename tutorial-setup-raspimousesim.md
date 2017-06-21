@@ -1,9 +1,18 @@
 # Raspberry Pi Mouse Simulatorの準備
 
-Simulatorの準備を行います。
+## 概要
+
+本ページでは以下の内容を実施します。
+
+* ROSのインストール
+* raspimouse_simのインストール
+
+## 手順
+
+ROSのインストール及びraspimouse_simのインストールを行います。
 [Gazebo用Raspberry Pi Mouseのセットアップ](preparation-gazebo)をご覧ください。
 
-Gazeboを使用しますのでUbuntu 64bitが動作するコンピュータ上で実行してください。
+Gazeboを使用しますのでUbuntu Desktop 64bitが動作するコンピュータ上で実行してください。
 
 参考までに動作確認に使用したマシンのスペックは以下の通りです。
 ![](./wiki/images/Screenshot-from-2016-09-12-163420.png)

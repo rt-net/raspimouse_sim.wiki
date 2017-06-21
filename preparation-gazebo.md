@@ -2,85 +2,115 @@
 
 GazeboでRaspberry Pi Mouseをシミュレーションするためのセットアップ方法
 
-## 動作確認済み環境
+## 概要
+
+Gazebo上でRaspberry Pi Mouseをシミュレートできるようにするため、以下のソフトウェアをインストールします。
+
+* ROS Indigo
+* Gazebo 2.x (ROSとともにインストール)
+* [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)
+
+### 動作確認済み環境
 
 * Ubuntu Desktop 14.04 LTS 64bit
-* ROS Indigo
-* Gazebo 2
 
-ROSのインストールについては[ROS Wiki](http://wiki.ros.org/indigo/Installation/Ubuntu)や[弊社ブログ](http://products.rt-net.jp/micromouse/archives/2985)をご覧ください。
+## 手順
 
-apt-getでインストールできる必要なパッケージは以下の通りです。
+以下の手順でインストール作業を進めていきます。
+
+1. ROSをインストール
+1. `catkin_ws`を準備
+1. [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)をインストール
+
+* [Tiryoh/ros_setup_scripts_Ubuntu14.04_desktop](https://github.com/Tiryoh/ros_setup_scripts_Ubuntu14.04_desktop)を使用
+* [ryuichiueda/raspimouse_sim_installer](https://github.com/ryuichiueda/raspimouse_sim_installer)を使用
+
+必要なコマンドをまとめると、以下のようになります。
+
+```
+sudo apt-get update
+sudo apt-get install -y curl
+bash -c "$(curl -SsfL https://git.io/ros-indigo-desktop)"
+source ~/.bashrc
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/
+catkin_init_workspace src
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+catkin_make && source ~/catkin_ws/devel/setup.bash
+bash -c "$(curl -SsfL https://git.io/raspimouse-sim-installer)"
+
+```
+
+## コマンド解説
+
+### ROSのインストール
+
+今回はROSのインストールに[ryuichiueda/ros_setup_scripts_Ubuntu14.04_server](https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu14.04_server)を改良した[Tiryoh/ros_setup_scripts_Ubuntu14.04_desktop](https://github.com/Tiryoh/ros_setup_scripts_Ubuntu14.04_desktop)を使用します。
+
+インストーラを使用するに当たり、まずは以下のコマンドでパッケージマネージャ(apt)のパッケージリストを最新版にし、curlをインストールします。1行ずつ実行してください。
+
+```
+sudo apt-get update
+sudo apt-get install -y curl
+```
+
+次にインストーラを実行します。
+```
+bash -c "$(curl -SsfL https://git.io/ros-indigo-desktop)"
+```
+
+最終的に以下のログが出ていればインストール成功です。
+
+```
+***INSTRUCTION*****************
+* do the following command    *
+* $ source ~/.bashrc          *
+* after that, try             *
+* $ LANG=C roscore            *
+*******************************
+```
+
+ROSのインストールについて詳しく調べたい場合は[ROS Wiki](http://wiki.ros.org/indigo/Installation/Ubuntu)をご覧ください。
+
+このインストーラを使ってapt-getでインストールするパッケージは以下の通りです。
 
 * ros-indigo-desktop-full
 * ros-indigo-gazebo-ros-control
 * ros-indigo-ros-controllers
 
-以下のコマンドでインストールすることができます。
+### `catkin_ws`の準備
+
+ROSのパッケージを保存するためのワークスペースを用意します。1行ずつ実行してください。
+
 ```
-sudo apt-get install ros-indigo-desktop-full ros-indigo-gazebo-ros-control ros-indigo-ros-controllers
+source ~/.bashrc
+mkdir -p ~/catkin_ws/src
+cd ~/catkin_ws/
+catkin_init_workspace src
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
+catkin_make && source ~/catkin_ws/devel/setup.bash
 ```
 
-apt-getコマンドは以下のコマンドでパッケージリストを最新版にした状態で実行してください。
+### [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)のインストール
+
+インストーラを実行します。
+
 ```
-sudo apt-get update
+bash -exv -c "$(curl -SsfL https://git.io/raspimouse-sim-installer)"
+```
+
+最終的に以下のログが出ていればインストール成功です。
+
+```
+###HOW TO VERIFY###
+# roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
+# rosrun raspimouse_control controller_vel_publisher.py
 ```
 
 raspimouse_simの実行にはraspimouse_rosのファイルが必要になります。
 
-[GitHub](https://github.com/ryuichiueda/raspimouse_ros)で公開されていますので、ダウンロードし、パッケージをビルドしておきます。
+このインストーラでは[ryuichiueda/raspimouse_ros](https://github.com/ryuichiueda/raspimouse_ros)と[rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim.git)をダウンロードし、それぞれビルドしています。
 
-Gitが使える環境であれば以下のコマンドでダウンロードすることが可能です。
-
-```
-git clone https://github.com/ryuichiueda/raspimouse_ros.git
-```
-
-git cloneする際には~/catkin_ws/srcディレクトリ内で実行するようにしてください。
-
-問題なくダウンロードできていれば以下のようなログが表示されます。
-```
-Cloning into 'raspimouse_sim'...
-remote: Counting objects: 73, done.
-remote: Compressing objects: 100% (60/60), done.
-remote: Total 73 (delta 9), reused 73 (delta 9), pack-reused 0
-Unpacking objects: 100% (73/73), done.
-Checking connectivity... done.
-```
-
-ビルドします。
-
-```
-(cd ~/catkin_ws && catkin_make) && source ~/catkin_ws/devel/setup.bash
-```
-
-続いてraspimouse_simを[GitHub](https://github.com/rt-net/raspimouse_sim.git)からダウンロードします。
-
-Gitが使える環境であれば以下のコマンドでダウンロードすることが可能です。
-
-```
-git clone https://github.com/rt-net/raspimouse_sim.git
-```
-
-先ほどと同様にgit cloneする際には~/catkin_ws/srcディレクトリ内で実行するようにしてください。
-
-パッケージダウンロード後はビルドします。
-
-```
-(cd ~/catkin_ws && catkin_make) && source ~/catkin_ws/devel/setup.bash
-```
-
-これらのコマンドをまとめると、以下のようになります。
-
-```
-sudo apt-get update
-sudo apt-get install ros-indigo-desktop-full ros-indigo-gazebo-ros-control ros-indigo-ros-controllers
-cd ~/catkin_ws/src
-git clone https://github.com/ryuichiueda/raspimouse_ros.git
-(cd ~/catkin_ws && catkin_make) && source ~/catkin_ws/devel/setup.bash
-git clone https://github.com/rt-net/raspimouse_sim.git
-(cd ~/catkin_ws && catkin_make) && source ~/catkin_ws/devel/setup.bash
-```
 
 ## Trubleshooting
 
@@ -103,3 +133,4 @@ Install space: /home/ubuntu/catkin_ws/install
 上記のようになにもビルドせず、目的のパッケージのcatkin_makeに失敗する場合があります。
 
 [ROSトラブルシューティング#catkin_make-failed](trubleshooting-ros#catkin_make-failed)をご覧ください。
+
