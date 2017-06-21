@@ -3,7 +3,7 @@
 
 Raspberry Pi MouseはメインボードにRaspberry Piを使った左右独立二輪方式の小型移動プラットフォームロボットです。
 
-![](./wiki/images/raspimouse.png)
+![](./images/raspimouse.png)
 
 Raspberry Pi Mouse公式ページはこちらです。  
 [Raspberry Pi Mouse | RT MicroMouse](http://products.rt-net.jp/micromouse/raspberry-pi-mouse)
