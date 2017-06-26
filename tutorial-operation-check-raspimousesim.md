@@ -34,7 +34,7 @@ roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 
 ![](./images/tutorial/launch_samplemazegazebo.png)
 
-ほかにもシミュレーション環境として床だけの空間のを公開しています。
+ほかにもシミュレーション環境として床だけの空間のものを公開しています。
 
 その場合は2枚目のウィンドウで実行したコマンドを以下のコマンドに変更することで実行できます。
 
