@@ -39,7 +39,7 @@ cd ~/catkin_ws/
 catkin_init_workspace src
 echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 catkin_make && source ~/catkin_ws/devel/setup.bash
-bash -c "$(curl -SsfL https://git.io/raspimouse-sim-installer)"
+bash -exv -c "$(curl -SsfL https://git.io/raspimouse-sim-installer)"
 
 ```
 
