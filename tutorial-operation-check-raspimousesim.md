@@ -1,23 +1,42 @@
 # Raspberry Pi Mouse Simulatorの動作確認
 
-`roscore`とベースシステムを起動します。
-`roscore`とベースシステムは同じTerminalのウィンドウでは起動できません。
+## 概要
+`roscore` とベースシステムを起動し、画面上にRaspberry Pi Mouseが出現することを確認したいと思います。
 
-今回の例では`roscore`をバックグラウンドで起動しています。
+ROSにおいてプログラム1つずつがノードと呼ばれます。  
+`roscore` はROSに必要なノードをまとめて起動するためのコマンドです。
 
-screenやtmuxなどのターミナルマルチプレクサを使用する方法やTerminalを別ウィンドウで新たに開く方法もあります。
+## 手順
+`roscore` とベースシステムは同じTerminalのウィンドウでは起動できません。
+そこで、Terminalをウィンドウを2つ開き、それぞれで `roscore` とベースシステムを起動します。
+
+![](./images/tutorial/two_terminals.png)
+
+1枚目のウィンドウで以下のコマンドを入力します。
 
 ```
-roscore &
+roscore
+```
+
+![](./images/tutorial/launch_roscore.png)
+
+2枚目のウィンドウで以下のコマンドを入力します。
+
+```
 roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 ```
 
+![](./images/tutorial/launch_samplemaze.png)
+
 `raspimouse_with_samplemaze.launch`では3x3の簡易迷路が環境として指定されています。
 
+無事に起動できると以下のような表示になります。
 
-[GitHub](https://github.com/rt-net/raspimouse_sim)にはシミュレーション環境として床だけの空間のも公開してあります。
+![](./images/tutorial/launch_samplemazegazebo.png)
 
-その場合は以下のコマンドで実行できます。
+ほかにもシミュレーション環境として床だけの空間のを公開しています。
+
+その場合は2枚目のウィンドウで実行したコマンドを以下のコマンドに変更することで実行できます。
 
 ```
 roslaunch raspimouse_gazebo raspimouse_with_emptyworld.launch
