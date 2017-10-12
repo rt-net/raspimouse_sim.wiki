@@ -1,4 +1,12 @@
 # ROSのトラブルシューティング
+## Gazebo上のラズパイマウスが動かない
+
+ros-controlのパッケージが不足しているとラズパイマウスが動きません。
+以下のコマンドで追加パッケージをインストールしてください。
+```
+sudo apt-get install ros-indigo-gazebo-ros-control ros-indigo-ros-controllers
+```
+
 ## master may not be running yet
 ```
 Unable to register with master node [http://127.0.0.1:11311]: master may not be running yet. Will keep trying.
