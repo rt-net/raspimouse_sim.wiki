@@ -8,11 +8,13 @@ ROSを介さずGazebo上のロボットを動かします。
 ```
 rosrun raspimouse_control virtual_motors.py
 ```
-
+すると、以下のように表示されます。
 ```
 [ERROR] [1513340015.968574]: not enpowered
 ```
+これは、motorが通電していないことを示しています。
 
+motorが通電している場合、*ピコ*という音の後に、以下の表記に変わります。
 ```
 angular: 
   x: 0.0
