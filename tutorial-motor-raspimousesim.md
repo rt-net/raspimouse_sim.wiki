@@ -1,10 +1,11 @@
-# ROSを介さずに動かす
+# ROSを介さずにロボットを動かす
 ROSを介さずGazebo上のロボットを動かします。
 
 `raspimouse_control`の`scripts`ディレクトリの中にある[`virtual_motors.py`](https://github.com/rt-net/raspimouse_sim/blob/indigo-devel/raspimouse_control/scripts/virtual_motors.py)を使用します。
 
 こちらがPythonで記述されているsimulatorのRaspimouseのmotor動作ファイルです。
 
+motorに値を送るファイルが起動している状態で、別のTerminalウィンドウにて以下のように実行します。
 ```
 rosrun raspimouse_control virtual_motors.py
 ```
@@ -25,5 +26,12 @@ linear:
   y: 0.0
   z: 0.0
 ```
+## Trubleshooting
+### virtual_motorsが起動しない
+```
+Unable to register with master node [http://localhost:11311]: master may not be running yet. Will keep trying.
+```
+上記のようなメッセージが出て、動作しない事があります。
+ROSトラブルシューティング#master-may-not-be-running-yet(https://github.com/rt-net/raspimouse_sim/wiki#master-may-not-be-running-yet)をご覧ください。
 
 
