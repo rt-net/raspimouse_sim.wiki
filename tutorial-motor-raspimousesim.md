@@ -11,7 +11,7 @@ rosrun raspimouse_control virtual_motors.py
 ```
 すると、以下のように表示されます。
 ```
-<font color="Red">[ERROR] [1513340015.968574]: not enpowered</font>
+[ERROR] [1513340015.968574]: not enpowered
 ```
 これは、motorが通電していないことを示しています。
 
@@ -32,6 +32,7 @@ linear:
 Unable to register with master node [http://localhost:11311]: master may not be running yet. Will keep trying.
 ```
 上記のようなメッセージが出て、動作しない事があります。
+
 [ROSトラブルシューティング#master-may-not-be-running-yet](https://github.com/rt-net/raspimouse_sim/wiki/troubleshooting-ros)をご覧ください。
 
 
