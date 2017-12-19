@@ -28,9 +28,11 @@ linear:
 ```
 ## Gazeboの動作が重い場合
 GazeboのWouldにあるsceneをクリックします。
-![](./images/gazebo1.png)
+![](./images/tutorial/gazebo1.png)
+
 次にPropertyにあるshadowsがTrueになっているため、チェックを外しFalseにします。
-![](./images/gazebo2.png)
+![](./images/tutorial/gazebo2.png)
+
 ## Trubleshooting
 ### virtual_motorsが起動しない
 ```
