@@ -27,7 +27,7 @@ linear:
   z: 0.0
 ```
 ## Gazeboの動作が重い場合
-GazeboのWouldにあるsceneをクリックします。
+GazeboのWorldにあるsceneをクリックします。
 ![](./images/tutorial/gazebo1.png)
 
 次にPropertyにあるshadowsがTrueになっているため、チェックを外しFalseにします。
