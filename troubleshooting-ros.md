@@ -7,6 +7,7 @@ ros-controlのパッケージが不足しているとラズパイマウスが動
 sudo apt-get install ros-indigo-gazebo-ros-control ros-indigo-ros-controllers
 ```
 
+
 ## master may not be running yet
 ```
 Unable to register with master node [http://127.0.0.1:11311]: master may not be running yet. Will keep trying.
@@ -41,3 +42,18 @@ Install space: /home/ubuntu/catkin_ws/install
 ```
 source ~/catkin_ws/devel/setup.bash
 ```
+
+## Gazeboの動作が重い
+GazeboのWorldにあるsceneをクリックします。
+![](./images/tutorial/gazebo1.png)
+
+次にPropertyにあるshadowsがTrueになっているため、チェックを外しFalseにします。
+![](./images/tutorial/gazebo2.png)
+
+## Gazeboが起動しない
+```
+roscd raspimouse_control/scripts
+source gen_dev_file.sh
+```
+デバイスファイルが無いとGazeboが立ち上がる途中でシャットダウンしてしまいます。
+

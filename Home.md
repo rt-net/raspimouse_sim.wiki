@@ -34,7 +34,7 @@ GazeboでRaspberry Pi Mouseをシミュレーションするためのセット�
 1. [Raspberry Pi Mouse Simulatorの準備](tutorial-setup-raspimousesim)
 2. [Raspberry Pi Mouse Simulatorの動作確認](tutorial-operation-check-raspimousesim)
 3. [キーボードでTeleop](tutorial-teleop-keyboard-raspimousesim)
-4. [ROSを介さず動かす](tutorial-motor-raspimouse)
+4. [ロボットを動かす](tutorial-motor-raspimousesim)
 
 ## トラブルシューティングガイド
 
