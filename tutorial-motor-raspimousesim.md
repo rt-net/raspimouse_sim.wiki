@@ -1,13 +1,13 @@
-# ROSを介さずにロボットを動かす
-ROSを介さずGazebo上のロボットを動かします。
+# ラズパイマウスを動かす
+Gazebo上のラズパイマウスを動かします。
 
-`raspimouse_control`の`scripts`ディレクトリの中にある[`virtual_motors.py`](https://github.com/rt-net/raspimouse_sim/blob/indigo-devel/raspimouse_control/scripts/virtual_motors.py)を使用します。
+`raspimouse_control`の`scripts`ディレクトリの中にある[`virtual_motors.py`](https://github.com/rt-net/raspimouse_sim/blob/indigo-devel/raspimouse_control/scripts/virtual_motors.py)を使用しています。
 
-こちらがPythonで記述されているsimulatorのRaspimouseのmotor動作ファイルです。
 
-motorに値を送るファイルが起動している状態で、別のTerminalウィンドウにて以下のように実行します。
+### Gazeboを起動
+まずGazeboを起動させます。
 ```
-rosrun raspimouse_control virtual_motors.py
+roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 ```
 すると、以下のように表示されます。
 ```
@@ -15,31 +15,31 @@ rosrun raspimouse_control virtual_motors.py
 ```
 これは、motorが通電していないことを示しています。
 
-motorが通電している場合、**ピコ**という音の後に、以下の表記に変わります。
-```
-angular: 
-  x: 0.0
-  y: 0.0
-  z: 0.0
-linear: 
-  x: 0.0
-  y: 0.0
-  z: 0.0
-```
-## Gazeboの動作が重い場合
-GazeboのWorldにあるsceneをクリックします。
-![](./images/tutorial/gazebo1.png)
+motorが通電している場合、**ピコ**という音がなります。
 
-次にPropertyにあるshadowsがTrueになっているため、チェックを外しFalseにします。
-![](./images/tutorial/gazebo2.png)
+motorが通電しているかどうかは以下のコマンドで確認できます。
+```
+cd ~/../../dev/
+cat rtmotoren0
+```
+このとき、0が出力されたら通電しておらず、１が出力されたら通電しています。
+motorが通電していないと、ラズパイマウスは動きません。
+
+### ラズパイマウスを動かす
+ROSを介さずSimulator上のロボットを動かすことができます。
+それでは動かしていきます。
+```
+cd ~/../../dev/
+echo 200 > rtmotor_raw_l0
+echo -200 > rtmotor_raw_r0
+```
+まず一行目はdevというディレクトリに移動しています。
+二行目はleft motorに順方向に200Hz与えています。
+三行目はright motorに逆方向に200Hz与えています。
+3行目まで実行したとき、ラズパイマウスがその場で回転していたら成功です。
 
 ## Trubleshooting
-### virtual_motorsが起動しない
-```
-Unable to register with master node [http://localhost:11311]: master may not be running yet. Will keep trying.
-```
-上記のようなメッセージが出て、動作しない事があります。
-
+### Gazeboが重い
 [ROSトラブルシューティング#master-may-not-be-running-yet](https://github.com/rt-net/raspimouse_sim/wiki/troubleshooting-ros)をご覧ください。
 
 
