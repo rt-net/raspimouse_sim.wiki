@@ -9,13 +9,8 @@ Gazebo上のラズパイマウスを動かします。
 ```
 roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 ```
-すると、以下のように表示されます。
-```
-[ERROR] [1513340015.968574]: not enpowered
-```
-これは、motorが通電していないことを示しています。
 
-motorが通電している場合、**ピコ**という音がなります。(効果音は[効果音ラボ]さん(https://soundeffect-lab.info/)からお借りしました。
+motorが通電している場合、**ピコ**という音がなります。(効果音は[効果音ラボ](https://soundeffect-lab.info/)さんからお借りしました。
 
 motorが通電しているかどうかは以下のコマンドで確認できます。
 ```
