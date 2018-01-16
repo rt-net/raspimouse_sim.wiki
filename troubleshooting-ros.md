@@ -1,4 +1,5 @@
 # ROSのトラブルシューティング
+
 ## Gazebo上のラズパイマウスが動かない
 
 ros-controlのパッケージが不足しているとラズパイマウスが動きません。
@@ -50,10 +51,17 @@ GazeboのWorldにあるsceneをクリックします。
 次にPropertyにあるshadowsがTrueになっているため、チェックを外しFalseにします。
 ![](./images/tutorial/gazebo2.png)
 
-## Gazeboが起動しない
+## rtlightsensorについてのエラーが出る
 ```
-roscd raspimouse_control/scripts
-source gen_dev_file.sh
+[ERROR] [1515648685.827463, 0.414000]: failed to open rtlightsensor0
 ```
-デバイスファイルが無いとGazeboが立ち上がる途中でシャットダウンしてしまいます。
+上記のエラーが繰り返し出る場合、デバイスファイルが無い事があります。
+
+以下のコマンドを実行してください。
+
+一度実行していれば、大丈夫です。
+```
+roscd raspimouse_control/scripts/
+bash gen_dev_file.sh
+```
 
