@@ -1,7 +1,7 @@
 # Quick Start
 
 ```
-rosrun raspimouse_control/scripts/bash gen_dev_file.sh
+rosrun raspimouse_control gen_dev_file.sh
 roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 ```
 
