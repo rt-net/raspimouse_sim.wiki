@@ -61,7 +61,6 @@ GazeboのWorldにあるsceneをクリックします。
 
 一度実行していれば、大丈夫です。
 ```
-roscd raspimouse_control/scripts/
-bash gen_dev_file.sh
+rosrun raspimouse_control gen_dev_file.sh
 ```
 
