@@ -13,7 +13,7 @@ rosrun raspimouse_control gen_dev_file.sh
 roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 ```
 
-![](../images/raspimouse_samplemaze.png)
+![](./images/raspimouse_samplemaze.png)
 
 ## 解説
 
