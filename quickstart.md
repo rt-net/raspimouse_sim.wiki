@@ -1,6 +1,12 @@
 # Quick Start
 
-raspimouse_simのインストール後、以下のコマンドを実行してください。
+raspimouse_simを以下のコマンドでインストールします。
+
+```
+bash -exv -c "$(curl -sSfL https://git.io/raspimouse-sim-installer)"
+```
+
+raspimouse_simのインストール後、以下のコマンドでシミュレータを起動します。
 
 ```
 rosrun raspimouse_control gen_dev_file.sh
