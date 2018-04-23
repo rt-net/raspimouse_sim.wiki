@@ -27,10 +27,9 @@ Gazebo上で動きますので、ROS+Gazeboが動く環境ならどこでもご�
 
 1. [Raspberry Pi Mouse Simulatorのインストール](simulator_installation_xenial)
 2. [Raspberry Pi Mouse Simulatorの起動](how_to_use_raspimouse_sim)
-3. [キーボードでTeleop](tutorial-teleop-keyboard-raspimousesim)
-4. [ロボットを動かす](tutorial-motor-raspimousesim)
+3. [シミュレータ上でRaspberry Pi Mouseを動かす](tutorial-motor-raspimousesim)
 
 ## FAQ
 
-* [ROSのトラブルシューティング](troubleshooting-ros)
+* [ROSのトラブルシューティング](troubleshooting)
 
