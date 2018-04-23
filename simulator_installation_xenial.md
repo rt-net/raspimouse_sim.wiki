@@ -1,8 +1,8 @@
-# Gazebo用Raspberry Pi Mouseのセットアップ
+# Raspberry Pi Mouse Simulatorのインストール方法(Ubuntu Xenial)
 
 GazeboでRaspberry Pi Mouseをシミュレーションするためのセットアップ方法
 
-__Ubuntu 14.04を使用している場合は[Gazebo用Raspberry Pi Mouseのセットアップ(Trusty)](preparation-gazebo-trusty)をご覧ください。__
+__Ubuntu 14.04を使用している場合は[Raspberry Pi Mouse Simulatorのインストール方法(Ubuntu Trusty)](preparation-gazebo-trusty)をご覧ください。__
 
 ## 概要
 
