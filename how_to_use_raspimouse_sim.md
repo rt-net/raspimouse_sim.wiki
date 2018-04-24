@@ -1,21 +1,18 @@
 # Raspberry Pi Mouse Simulatorの動作確認
 
 ## 概要
-`roscore` とベースシステムを起動し、画面上にRaspberry Pi Mouseが出現することを確認したいと思います。
-
-ROSにおいてプログラム1つずつがノードと呼ばれます。  
-`roscore` はROSに必要なノードをまとめて起動するためのコマンドです。
+シミュレータを起動し、画面上にRaspberry Pi Mouseが出現することを確認したいと思います。
 
 ## 手順
-`roscore` とベースシステムは同じTerminalのウィンドウでは起動できません。
-そこで、Terminalをウィンドウを2つ開き、それぞれで `roscore` とベースシステムを起動します。
+シミュレータの起動とシミュレータの操作は同じTerminalのウィンドウではできません。
+そこで、Terminalをウィンドウを2つ開き、一方でシミュレータを起動、もう一方でシミュレータの操作をします。
 
 ![](./images/tutorial/two_terminals.png)
 
 1枚目のウィンドウで以下のコマンドを入力します。
 
 ```
-roscore
+rosrun raspimouse_control gen_devfile.sh
 ```
 
 ![](./images/tutorial/launch_roscore.png)
