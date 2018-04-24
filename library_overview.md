@@ -31,7 +31,6 @@ Simulator Drivers (Requires raspimouse_gazebo)
 /gazebo/parameter_updates
 /gazebo/set_link_state
 /gazebo/set_model_state
-/lightsensors
 /raspimouse_on_gazebo/diff_drive_controller/cmd_vel
 /raspimouse_on_gazebo/diff_drive_controller/odom
 /raspimouse_on_gazebo/joint_states
