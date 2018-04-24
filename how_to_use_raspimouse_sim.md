@@ -7,38 +7,31 @@
 シミュレータの起動とシミュレータの操作は同じTerminalのウィンドウではできません。
 そこで、Terminalをウィンドウを2つ開き、一方でシミュレータを起動、もう一方でシミュレータの操作をします。
 
-![](./images/tutorial/two_terminals.png)
+![](./images/launch_two_terminals.png)
 
-1枚目のウィンドウで以下のコマンドを入力します。
+まず、1枚目のウィンドウでシミュレータ用のデバイスファイルを作成します。次のコマンドを入力します（管理者権限が必要です）。
 
 ```
-rosrun raspimouse_control gen_devfile.sh
+rosrun raspimouse_control gen_dev_file.sh
 ```
 
-![](./images/tutorial/launch_roscore.png)
+![](./images/rosrun_gen_dev_file.png)
 
-2枚目のウィンドウで以下のコマンドを入力します。
+次に、同じ1枚目のウィンドウでシミュレータを起動します。
 
 ```
 roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 ```
 
-![](./images/tutorial/launch_samplemaze.png)
+![](./images/roslaunch_raspimouse_with_samplemaze.png)
 
-`raspimouse_with_samplemaze.launch`では3x3の簡易迷路が環境として指定されています。
+`raspimouse_with_samplemaze.launch`では3x3の簡易迷路が環境として指定されています。  
+Gazeboが起動しますのでしばらく待ちます。
 
-無事に起動できると以下のような表示になります。
+![](./images/launch_gazebo.png)
 
-![](./images/tutorial/launch_samplemazegazebo.png)
-
-ほかにもシミュレーション環境として床だけの空間のものを公開しています。
-
-その場合は2枚目のウィンドウで実行したコマンドを以下のコマンドに変更することで実行できます。
+2枚目のウィンドウで以下のコマンドを入力します。
 
 ```
-roslaunch raspimouse_gazebo raspimouse_with_emptyworld.launch
+cat /dev/rtlightsensor0
 ```
-
-この状態でROSのノードが準備出来ました。
-
-次は[キーボードでTeleop](tutorial-teleop-keyboard-raspimousesim)です。
