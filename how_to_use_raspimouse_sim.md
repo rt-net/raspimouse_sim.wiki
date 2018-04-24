@@ -35,3 +35,5 @@ Gazeboが起動しますのでしばらく待ちます。
 ```
 cat /dev/rtlightsensor0
 ```
+
+![](./images/cat_rtlightsensor0.png)
