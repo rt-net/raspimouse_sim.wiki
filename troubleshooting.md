@@ -46,10 +46,10 @@ source ~/catkin_ws/devel/setup.bash
 
 ## Gazeboの動作が重い
 GazeboのWorldにあるsceneをクリックします。
-![](./images/tutorial/gazebo1.png)
+![](./images/gazebo1.png)
 
 次にPropertyにあるshadowsがTrueになっているため、チェックを外しFalseにします。
-![](./images/tutorial/gazebo2.png)
+![](./images/gazebo2.png)
 
 ## rtlightsensorについてのエラーが出る
 ```
