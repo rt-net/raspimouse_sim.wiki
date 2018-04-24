@@ -1,26 +1,18 @@
 # [[HOME]]
-# Simulator
-## ライブラリ
 
-* [ライブラリ概要](overview-lib)
+* [ライブラリ概要](library_overview)
 
-## セットアップ
+## QuickStart
 
-* [Gazebo用Raspberry Pi Mouseのセットアップ](preparation-gazebo)
+* [QuickStart](quickstart)
 
-## 起動方法
+## 使用方法
 
-* [Raspberry Pi Mouse Simlulatorの起動方法](bringup-raspimousesim)
+1. [Raspberry Pi Mouse Simulatorのインストール](simulator_installation_xenial)
+2. [Raspberry Pi Mouse Simulatorの起動](how_to_use_raspimouse_sim)
+3. [シミュレータ上でRaspberry Pi Mouseを動かす](tutorial-motor-raspimousesim)
 
-## チュートリアル
+## FAQ
 
-### Raspberry Pi Mouse Simulator
-
-1. [Raspberry Pi Mouse Simulatorの準備](tutorial-setup-raspimousesim)
-2. [Raspberry Pi Mouse Simulatorの動作確認](tutorial-operation-check-raspimousesim)
-3. [キーボードでTeleop](tutorial-teleop-keyboard-raspimousesim)
-
-## トラブルシューティングガイド
-
-* [ROSのトラブルシューティング](trubleshooting-ros)
+* [ROSのトラブルシューティング](troubleshooting)
 
