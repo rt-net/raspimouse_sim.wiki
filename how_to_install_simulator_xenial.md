@@ -1,20 +1,20 @@
-# Raspberry Pi Mouse Simulatorのインストール方法(Ubuntu Trusty)
+# Raspberry Pi Mouse Simulatorのインストール方法(Ubuntu Xenial)
 
 GazeboでRaspberry Pi Mouseをシミュレーションするためのセットアップ方法
 
-__Ubuntu 16.04を使用している場合は[Raspberry Pi Mouse Simulatorのインストール方法(Ubuntu Xenial)](simulator_installation_xenial)をご覧ください。__
+__Ubuntu 14.04を使用している場合は[Raspberry Pi Mouse Simulatorのインストール方法(Ubuntu Trusty)](how_to_install_simulator_trusty)をご覧ください。__
 
 ## 概要
 
 Gazebo上でRaspberry Pi Mouseをシミュレートできるようにするため、以下のソフトウェアをインストールします。
 
-* ROS Indigo
-* Gazebo 2.x (ROSとともにインストール)
+* ROS Kinetic
+* Gazebo 7.x (ROSとともにインストール)
 * [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)
 
 ### 動作確認済み環境
 
-* Ubuntu Desktop 14.04 LTS 64bit
+* Ubuntu Desktop 16.04 LTS 64bit
 
 ## 手順
 
@@ -24,7 +24,7 @@ Gazebo上でRaspberry Pi Mouseをシミュレートできるようにするた�
 1. `catkin_ws`を準備
 1. [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)をインストール
 
-* [Tiryoh/ros_setup_scripts_Ubuntu14.04_desktop](https://github.com/Tiryoh/ros_setup_scripts_Ubuntu14.04_desktop)を使用
+* [ryuichiueda/ros_setup_scripts_Ubuntu16.04_desktop](https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu16.04_desktop)を使用
 * [ryuichiueda/raspimouse_sim_installer](https://github.com/ryuichiueda/raspimouse_sim_installer)を使用
 
 必要なコマンドをまとめると、以下のようになります。
@@ -32,7 +32,7 @@ Gazebo上でRaspberry Pi Mouseをシミュレートできるようにするた�
 ```
 sudo apt-get update
 sudo apt-get install -y curl
-bash -c "$(curl -SsfL https://git.io/ros-indigo-desktop)"
+bash -c "$(curl -SsfL https://git.io/ros-kinetic-desktop)"
 source ~/.bashrc
 mkdir -p ~/catkin_ws/src
 cd ~/catkin_ws/
@@ -47,7 +47,7 @@ source ~/.bashrc
 
 ### ROSのインストール
 
-今回はROSのインストールに[ryuichiueda/ros_setup_scripts_Ubuntu14.04_server](https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu14.04_server)を改良した[Tiryoh/ros_setup_scripts_Ubuntu14.04_desktop](https://github.com/Tiryoh/ros_setup_scripts_Ubuntu14.04_desktop)を使用します。
+今回はROSのインストールに[ryuichiueda/ros_setup_scripts_Ubuntu16.04_desktop](https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu16.04_desktop)を使用します。
 
 インストーラを使用するに当たり、まずは以下のコマンドでパッケージマネージャ(apt)のパッケージリストを最新版にし、curlをインストールします。1行ずつ実行してください。
 
@@ -58,7 +58,7 @@ sudo apt-get install -y curl
 
 次にインストーラを実行します。
 ```
-bash -c "$(curl -SsfL https://git.io/ros-indigo-desktop)"
+bash -c "$(curl -SsfL https://git.io/ros-kinetic-desktop)"
 ```
 
 最終的に以下のログが出ていればインストール成功です。
@@ -72,13 +72,13 @@ bash -c "$(curl -SsfL https://git.io/ros-indigo-desktop)"
 *******************************
 ```
 
-ROSのインストールについて詳しく調べたい場合は[ROS Wiki](http://wiki.ros.org/indigo/Installation/Ubuntu)をご覧ください。
+ROSのインストールについて詳しく調べたい場合は[ROS Wiki](http://wiki.ros.org/kinetic/Installation/Ubuntu)をご覧ください。
 
 このインストーラを使ってapt-getでインストールするパッケージは以下の通りです。
 
-* ros-indigo-desktop-full
-* ros-indigo-gazebo-ros-control
-* ros-indigo-ros-controllers
+* ros-kinetic-desktop-full
+* ros-kinetic-gazebo-ros-control
+* ros-kinetic-ros-controllers
 
 ### `catkin_ws`の準備
 
