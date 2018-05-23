@@ -16,11 +16,11 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 * ROS wiki  
   * [raspimouse_sim - ROS Wiki](http://wiki.ros.org/raspimouse_sim)
 
-## ライブラリ
+## パッケージ
 
-* [ライブラリ概要](library_overview)
+* [パッケージ概要](library_overview)
 
-### 関連ライブラリ
+### 関連パッケージ
 
 * [raspimouse_ros](https://github.com/ryuichiueda/raspimouse_ros)
 * [raspimouse_ros_2](https://github.com/ryuichiueda/raspimouse_ros_2)
