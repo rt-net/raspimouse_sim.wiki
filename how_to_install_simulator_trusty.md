@@ -136,4 +136,4 @@ Install space: /home/ubuntu/catkin_ws/install
 
 `setup.bash`を再読み込みしてからcatkin_makeしてみてください。
 
-詳しくは[ROSトラブルシューティング#catkin_make-failed](troubleshooting-ros#catkin_make-failed)をご覧ください。
+詳しくは[ROSトラブルシューティング#catkin_make-failed](troubleshooting#catkin_make-failed)をご覧ください。
