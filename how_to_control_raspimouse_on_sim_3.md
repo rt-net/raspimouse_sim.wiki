@@ -1,55 +1,41 @@
 # シミュレータ上のラズパイマウスを動かす方法 Part3
+## ラズパイマウスを動かすまでの流れ
+1. [距離センサから値を読み取る](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_1)
+2. [モータを動かし方](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_2)
+3. [実際にラズパイマウスを動かす](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_3)←今ここ
+4. [コントローラでラズパイマウスを動かす](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_4)
 
-part3ではコントローラでラズパイマウスを動かします。
+part3ではキーボードでラズパイマウスを動かします。
 
-## 前準備
-コントローラで動かすために、[Ryo Okazaki](https://github.com/zaki0929)さんの[`raspimouse_game_controller`](https://github.com/zaki0929/raspimouse_game_controller)を使用させていただきます。
+`raspimouse_control` の `scripts` ディレクトリの中にある [`controller_vel_publisher.py`](https://github.com/rt-net/raspimouse_sim/blob/kinetic-devel/raspimouse_control/scripts/controller_vel_publisher.py) を使用します。
 
-```
-git clone git@github.com:zaki0929/raspimouse_game_controller.git
-cd ~/catkin_ws
-catkin_make
-```
-
-次にコントローラを扱うために必要な`joy_node`をインストールします。すでに`joy_node`をインストールしている場合は行わなくて大丈夫です。
-
-```
-sudo apt install ros-kinetic-joy
-```
-
-以上で準備完了です。
-
-## コントローラでラズパイマウスを動かす
-今回は**Logicool Wireless Gamepad F710**を使用します。
-
-詳しくは[`raspimouse_game_controller`](https://github.com/zaki0929/raspimouse_game_controller)の[README](https://github.com/zaki0929/raspimouse_game_controller/blob/master/README.md)をご覧下さい。
-
+## キーボードでラズパイマウスを動かす
 まず、前回と同様に[Raspberry Pi Mouse Simulatorの起動](how_to_use_raspimouse_sim)に従い、Gazeboを起動します。
 
-別のターミナルで、以下のコマンドを実行します。
-
-このコマンドが、コントローラでラズパイマウスを動かすときに使用するコマンドです。実行すると自動的にモータが通電します。
+別のターミナルで以下のコマンドを実行します。
 
 ```
-roslaunch raspimouse_gamepad_control run_with_base_nodes.launch
+rosrun raspimouse_control controller_vel_publisher.py
 ```
 
-次に、コントローラの上のスイッチが**D**の方に傾いていて、MODEのランプが**付いている**ことを確認します。
+すると次のようにキー入力待機状態になります。
 
-![](./images/logicool_mode.JPG)
+```
+w: forward, s: backward, a: left, d: right >
+```
 
-操作するときは**X**を押しながら、左の**十字キー**を押します。
-![](./images/logicool_how_to_use.JPG)
+よくあるゲームの移動方法と同じで `w` で前進、 `s` で後退、 `a` で左へ超信地旋回、 `d` で右へ超信地旋回できます。
 
-
-## コントローラを使用している様子：
-![](./images/raspi_sim_logicool.gif)
+![](./images/telop-keyboard.png)
 
 ## Trubleshooting
-### joy_nodeについてのエラー
-```
-[ERROR] [1526893382.851884948]: Couldn't open joystick /dev/input/js0. Will retry every second.
-```
-上記のエラーが出て、コントローラが反応しないことがあります。
 
-コントローラを接続し直してみて下さい。
+### vel_publisherが起動しない
+```
+Unable to register with master node [http://127.0.0.1:11311]: master may not be running yet. Will keep trying.
+```
+上記のようなメッセージが出て、コマンド入力状態にならないことがあります。
+
+[ROSトラブルシューティング#master-may-not-be-running-yet](trubleshooting-ros#master-may-not-be-running-yet)をご覧ください。
+
+
