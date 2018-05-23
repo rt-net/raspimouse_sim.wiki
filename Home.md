@@ -8,7 +8,7 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 
 ![](./wiki/images/raspimouse_samplemaze.png)
 
-### 関連ページ
+## 関連ページ
 
 * Raspberry Pi Mouse公式ページ
   * [Raspberry Pi Mouse | RT MicroMouse](http://products.rt-net.jp/micromouse/raspberry-pi-mouse)
@@ -16,11 +16,11 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 * ROS wiki  
   * [raspimouse_sim - ROS Wiki](http://wiki.ros.org/raspimouse_sim)
 
-### ライブラリ
+## ライブラリ
 
 * [ライブラリ概要](library_overview)
 
-#### 関連ライブラリ
+### 関連ライブラリ
 
 * [raspimouse_ros](https://github.com/ryuichiueda/raspimouse_ros)
 * [raspimouse_ros_2](https://github.com/ryuichiueda/raspimouse_ros_2)
