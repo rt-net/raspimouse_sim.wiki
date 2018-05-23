@@ -23,4 +23,4 @@ roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 
 次に、2行目のコマンド`roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch`ではGazeboを起動し、サンプル迷路上にRaspberry Pi Mouseを配置するlaunchファイルを呼び出しています。
 
-チュートリアルと詳細なセットアップ方法は[Wiki](https://github.com/rt-net/raspimouse_sim_wiki/wiki#%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95)にまとめています。
+チュートリアルと詳細なセットアップ方法は[Wiki](https://github.com/rt-net/raspimouse_sim/wiki)にまとめています。
