@@ -32,12 +32,13 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 ## 使用方法
 ### シミュレータのインストールと動作確認
 
-1. [Raspberry Pi Mouse Simulatorのインストール](how_to_install_simulator_xenial)
-2. [Raspberry Pi Mouse Simulatorの起動](how_to_use_raspimouse_sim)
+1. [ROSのインストール](how_to_install_ros_xenial)
+2. [Raspberry Pi Mouse Simulatorのインストール](how_to_install_simulator_xenial)
+3. [Raspberry Pi Mouse Simulatorの起動](how_to_use_raspimouse_sim)
 
 ### シミュレータ上のラズパイマウスを動かす方法
 
-3. [シミュレータ上のラズパイマウスを動かす Part1](how_to_control_raspimouse_on_sim_1)
+4. [シミュレータ上のラズパイマウスを動かす Part1](how_to_control_raspimouse_on_sim_1)
 
 ## FAQ
 

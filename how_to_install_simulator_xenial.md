@@ -8,46 +8,32 @@ __Ubuntu 14.04を使用している場合は[Raspberry Pi Mouse Simulatorのイ�
 
 Gazebo上でRaspberry Pi Mouseをシミュレートできるようにするため、以下のソフトウェアをインストールします。
 
-* ROS Kinetic
-* Gazebo 7.x (ROSとともにインストール)
 * [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)
 
 ### 動作確認済み環境
 
 * Ubuntu Desktop 16.04 LTS 64bit
+  * ROS Kinetic
+  * Gazebo 7.x (ROSとともにインストール)
+
+ROSのインストールが完了していない場合は[ROSのインストール方法](how_to_install_ros_xenial)をご覧ください。
 
 ## 手順
 
-以下の手順でインストール作業を進めていきます。
-
-1. ROSをインストール
-1. `catkin_ws`を準備
-1. [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)をインストール
-
-* [ryuichiueda/ros_setup_scripts_Ubuntu16.04_desktop](https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu16.04_desktop)を使用
-* [ryuichiueda/raspimouse_sim_installer](https://github.com/ryuichiueda/raspimouse_sim_installer)を使用
+[ryuichiueda/raspimouse_sim_installer](https://github.com/ryuichiueda/raspimouse_sim_installer)を使用して[rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)のインストール作業を進めていきます。
 
 必要なコマンドをまとめると、以下のようになります。
 
 ```
 sudo apt-get update
 sudo apt-get install -y curl
-bash -c "$(curl -SsfL https://git.io/ros-kinetic-desktop)"
-source ~/.bashrc
-mkdir -p ~/catkin_ws/src
-cd ~/catkin_ws/
-catkin_init_workspace src
-echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
-catkin_make && source ~/catkin_ws/devel/setup.bash
 bash -exv -c "$(curl -SsfL https://git.io/raspimouse-sim-installer)"
 source ~/.bashrc
 ```
 
 ## コマンド解説
 
-### ROSのインストール
-
-今回はROSのインストールに[ryuichiueda/ros_setup_scripts_Ubuntu16.04_desktop](https://github.com/ryuichiueda/ros_setup_scripts_Ubuntu16.04_desktop)を使用します。
+### [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)のインストール
 
 インストーラを使用するに当たり、まずは以下のコマンドでパッケージマネージャ(apt)のパッケージリストを最新版にし、curlをインストールします。1行ずつ実行してください。
 
@@ -57,45 +43,6 @@ sudo apt-get install -y curl
 ```
 
 次にインストーラを実行します。
-```
-bash -c "$(curl -SsfL https://git.io/ros-kinetic-desktop)"
-```
-
-最終的に以下のログが出ていればインストール成功です。
-
-```
-***INSTRUCTION*****************
-* do the following command    *
-* $ source ~/.bashrc          *
-* after that, try             *
-* $ LANG=C roscore            *
-*******************************
-```
-
-ROSのインストールについて詳しく調べたい場合は[ROS Wiki](http://wiki.ros.org/kinetic/Installation/Ubuntu)をご覧ください。
-
-このインストーラを使ってapt-getでインストールするパッケージは以下の通りです。
-
-* ros-kinetic-desktop-full
-* ros-kinetic-gazebo-ros-control
-* ros-kinetic-ros-controllers
-
-### `catkin_ws`の準備
-
-ROSのパッケージを保存するためのワークスペースを用意します。1行ずつ実行してください。
-
-```
-source ~/.bashrc
-mkdir -p ~/catkin_ws/src
-cd ~/catkin_ws/
-catkin_init_workspace src
-echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
-catkin_make && source ~/catkin_ws/devel/setup.bash
-```
-
-### [rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim)のインストール
-
-インストーラを実行します。
 
 ```
 bash -exv -c "$(curl -SsfL https://git.io/raspimouse-sim-installer)"
@@ -109,10 +56,13 @@ bash -exv -c "$(curl -SsfL https://git.io/raspimouse-sim-installer)"
 # rosrun raspimouse_control controller_vel_publisher.py
 ```
 
-raspimouse_simの実行にはraspimouse_rosのファイルが必要になります。
+このインストーラでは[rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim.git)をダウンロードし、ビルドおよび実行に必要な追加パッケージをインストールしています。
 
-このインストーラでは[ryuichiueda/raspimouse_ros](https://github.com/ryuichiueda/raspimouse_ros)と[rt-net/raspimouse_sim](https://github.com/rt-net/raspimouse_sim.git)をダウンロードし、それぞれビルドしています。
+最後に設定を再読み込みしてインストール完了です。
 
+```
+source ~/.bashrc
+```
 
 ## Trubleshooting
 
@@ -136,4 +86,4 @@ Install space: /home/ubuntu/catkin_ws/install
 
 `setup.bash`を再読み込みしてからcatkin_makeしてみてください。
 
-詳しくは[ROSトラブルシューティング#catkin_make-failed](troubleshooting#catkin_make-failed)をご覧ください。
+詳しくは[ROSトラブルシューティング](troubleshooting#catkin_make-failed)をご覧ください。
