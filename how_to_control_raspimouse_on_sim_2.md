@@ -20,7 +20,7 @@ part2ではモータの動かし方についてです。
 
 
 ```
-echo 1 > /dev/rtmoteren0
+echo 1 > /dev/rtmotoren0
 ```
 
 モータが通電した場合、**ピコ**という音がなります。(効果音は[効果音ラボ](https://soundeffect-lab.info/)さんからお借りしました。)
