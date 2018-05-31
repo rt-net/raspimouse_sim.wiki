@@ -1,17 +1,20 @@
 # シミュレータ上のラズパイマウスを動かす方法 Part1
 
 ## ラズパイマウスを動かすまでの流れ
-シミュレータ上のラズパイマウスを動かす方法を複数回に分けて操作をしていきます。
+シミュレータ上のラズパイマウスを動かす方法を複数回に分けて紹介していきます。
 
-1. [距離センサから値を読み取る](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_1)←今ここ
-2. [モータを動かし方](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_2)
-3. [実際にラズパイマウスを動かす](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_3)
-4. [コントローラでラズパイマウスを動かす](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_4)
+1. [距離センサの値の読み取り方](how_to_control_raspimouse_on_sim_1)←今ここ
+2. [モータを動かし方](how_to_control_raspimouse_on_sim_2)
+3. [ラズパイマウスの動かし方](how_to_control_raspimouse_on_sim_3)
+4. [コントローラを用いたラズパイマウスの動かし方](how_to_control_raspimouse_on_sim_4)
 
 Part1では距離センサについてです。
 
-`raspimouse_control`の`scripts`ディレクトリの中にある[`virtual_led_sensors.py`](https://github.com/rt-net/raspimouse_sim/blob/indigo-devel/raspimouse_control/scripts/virtual_led_sensors.py)を使用しています。
+ラズパイマウスでは距離センサが４つ付いています。
 
+距離センサよりセンサ値を得ることができます。
+
+## 距離センサから値を読み取る
 まず、[Raspberry Pi Mouse Simulatorの起動](how_to_use_raspimouse_sim)に従い、Gazeboを起動します。
 
 Gazeboが起動できたのを確認したら、2枚目のウィンドウで以下のコマンドを入力します。
@@ -41,4 +44,4 @@ Simulator上のラズパイマウスの動きがカクカクしてしまうこ�
 ```
 上記のエラーが繰り返し出る場合、デバイスファイルが無いことがあります。
 
-[ROSトラブルシューティング](https://github.com/rt-net/raspimouse_sim/wiki/troubleshooting-ros)をご覧ください。
+[ROSトラブルシューティング](troubleshooting-ros)をご覧ください。
