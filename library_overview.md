@@ -21,7 +21,7 @@ Simulator Data (Requires raspimouse_control)
 
 Simulator Drivers (Requires raspimouse_gazebo)
 
-## ROS topics
+## ROS Topics
 
 ```
 /clock
@@ -43,3 +43,5 @@ Simulator Drivers (Requires raspimouse_gazebo)
 /tf
 /tf_static
 ```
+
+## Device Files
