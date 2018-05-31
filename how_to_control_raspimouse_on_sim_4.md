@@ -1,17 +1,19 @@
 # シミュレータ上のラズパイマウスを動かす方法 Part4
 ## ラズパイマウスを動かすまでの流れ
-1. [距離センサから値を読み取る](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_1)
-2. [モータを動かし方](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_2)
-3. [実際にラズパイマウスを動かす](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_3)
-4. [コントローラでラズパイマウスを動かす](https://github.com/rt-net/raspimouse_sim/wiki/how_to_control_raspimouse_on_sim_4)←今ここ
+1. [距離センサの値の読み取り方](how_to_control_raspimouse_on_sim_1)
+2. [モータを動かし方](how_to_control_raspimouse_on_sim_2)
+3. [キーボードを用いたラズパイマウスの動かし方](how_to_control_raspimouse_on_sim_3)
+4. [コントローラを用いたラズパイマウスの動かし方](how_to_control_raspimouse_on_sim_4)←今ここ
 
-part4ではコントローラでラズパイマウスを動かします。
+part4ではコントローラを用いてシミュレータ上のラズパイマウスを動かす方法を紹介します。
+
+コントローラを用いることにより、キーボードで操作するより自由に操作することができます。
 
 ## 前準備
 コントローラで動かすために、[Ryo Okazaki](https://github.com/zaki0929)さんの[`raspimouse_game_controller`](https://github.com/zaki0929/raspimouse_game_controller)を使用させていただきます。
 
 ```
-git clone git@github.com:zaki0929/raspimouse_game_controller.git
+git clone https://github.com/zaki0929/raspimouse_game_controller.git
 cd ~/catkin_ws
 catkin_make
 ```

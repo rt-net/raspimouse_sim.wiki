@@ -5,19 +5,19 @@
 
 1. [距離センサの値の読み取り方](how_to_control_raspimouse_on_sim_1)←今ここ
 2. [モータを動かし方](how_to_control_raspimouse_on_sim_2)
-3. [ラズパイマウスの動かし方](how_to_control_raspimouse_on_sim_3)
+3. [キーボードを用いたラズパイマウスの動かし方](how_to_control_raspimouse_on_sim_3)
 4. [コントローラを用いたラズパイマウスの動かし方](how_to_control_raspimouse_on_sim_4)
 
 Part1では距離センサについてです。
 
-ラズパイマウスでは距離センサが４つ付いています。
+ラズパイマウスには距離センサが４つ付いています。
 
 距離センサよりセンサ値を得ることができます。
 
 ## 距離センサから値を読み取る
 まず、[Raspberry Pi Mouse Simulatorの起動](how_to_use_raspimouse_sim)に従い、Gazeboを起動します。
 
-Gazeboが起動できたのを確認したら、2枚目のウィンドウで以下のコマンドを入力します。
+Gazeboが起動したら、2枚目のウィンドウで以下のコマンドを入力します。
 
 ```
 cat /dev/rtlightsensor0
@@ -44,4 +44,4 @@ Simulator上のラズパイマウスの動きがカクカクしてしまうこ�
 ```
 上記のエラーが繰り返し出る場合、デバイスファイルが無いことがあります。
 
-[ROSトラブルシューティング](troubleshooting-ros)をご覧ください。
+[ROSトラブルシューティング](troubleshooting)をご覧ください。
