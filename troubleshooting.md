@@ -44,7 +44,7 @@ Install space: /home/ubuntu/catkin_ws/install
 source ~/catkin_ws/devel/setup.bash
 ```
 
-## Gazeboの動作が重い
+## Gazeboの動作がカクカクする/Gazeboのフレームレートが低い
 GazeboのWorldにあるsceneをクリックします。
 ![](./images/gazebo1.png)
 
