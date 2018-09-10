@@ -39,6 +39,9 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 ### シミュレータ上のラズパイマウスを動かす方法
 
 4. [シミュレータ上のラズパイマウスを動かす Part1](how_to_control_raspimouse_on_sim_1)
+5. [シミュレータ上のラズパイマウスを動かす Part2](how_to_control_raspimouse_on_sim_2)
+6. [シミュレータ上のラズパイマウスを動かす Part3](how_to_control_raspimouse_on_sim_3)
+7. [シミュレータ上のラズパイマウスを動かす Part4](how_to_control_raspimouse_on_sim_4)
 
 ## FAQ
 
