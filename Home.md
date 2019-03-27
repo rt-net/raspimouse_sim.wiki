@@ -8,6 +8,19 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 
 ![](./wiki/images/raspimouse_samplemaze.png)
 
+## 本リポジトリについて
+
+本リポジトリは以下のブランチから構成されています。
+
+* indigo-devel
+* kinetic-devel
+* melodic-devel
+* rpim_book_version
+
+`rpim_book_version`ブランチは書籍「[Raspberry Piで学ぶ ROSロボット入門](https://www.nikkeibp.co.jp/atclpubmkt/book/17/261040/)」で紹介されているバージョンです。
+そのほかのブランチはROSのバージョンごとに分けており、'[ros distribution]-devel'となるように命名しています。
+例えば、ROS Kineticでは`kinetic-devel`にて動作確認を行っており、それにあわせてREADMEを記述しています。
+
 ## 関連ページ
 
 * Raspberry Pi Mouse公式ページ
