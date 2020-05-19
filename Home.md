@@ -12,6 +12,7 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 
 本リポジトリは以下のブランチから構成されています。
 
+* master
 * indigo-devel
 * kinetic-devel
 * melodic-devel
@@ -20,6 +21,9 @@ Gazebo上で動きます。ROSとGazeboがインストールされた環境で�
 `rpim_book_version`ブランチは書籍「[Raspberry Piで学ぶ ROSロボット入門](https://www.nikkeibp.co.jp/atclpubmkt/book/17/261040/)」で紹介されているバージョンです。
 そのほかのブランチはROSのバージョンごとに分けており、'[ros distribution]-devel'となるように命名しています。
 例えば、ROS Kineticでは`kinetic-devel`にて動作確認を行っており、それにあわせてREADMEを記述しています。
+
+masterが開発用のブランチです。PR等はこちらへ出してください。  
+その他のEOLでないROSディストリビューションのブランチはmasterからコミットを取り込んでいきます。
 
 ## 関連ページ
 
