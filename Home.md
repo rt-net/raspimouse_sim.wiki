@@ -6,7 +6,7 @@ Raspberry Pi Mouse SimulatorはメインボードにRaspberry Piを使った左�
 
 Gazebo上で動きます。ROSとGazeboがインストールされた環境で使用することができます。
 
-![](./wiki/images/raspimouse_samplemaze.png)
+![Image from Gyazo](https://i.gyazo.com/5735ee3e2231dfbb89792522e3d037fa.gif)
 
 ## 本リポジトリについて
 
