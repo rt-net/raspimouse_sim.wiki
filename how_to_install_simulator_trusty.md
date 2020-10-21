@@ -1,5 +1,9 @@
 # Raspberry Pi Mouse Simulatorのインストール方法(Ubuntu Trusty)
 
+Ubuntu 14.04 および　ROS Indigoのサポートは終了しています。
+
+以下のドキュメントの更新も終了しているため掲載されている情報は古い可能性があります。
+
 GazeboでRaspberry Pi Mouseをシミュレーションするためのセットアップ方法
 
 __Ubuntu 16.04を使用している場合は[Raspberry Pi Mouse Simulatorのインストール方法(Ubuntu Xenial)](how_to_install_simulator_xenial)をご覧ください。__
