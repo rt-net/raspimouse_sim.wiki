@@ -1,7 +1,7 @@
 # Raspberry Pi Mouse Simulatorの動作確認
 
 ## 概要
-シミュレータを起動し、画面上にRaspberry Pi Mouseが出現することを確認したいと思います。
+シミュレータを起動し、画面上にRaspberry Pi Mouseが出現することを確認します。
 
 ## 手順
 シミュレータの起動とシミュレータの操作は同じTerminalのウィンドウではできません。
@@ -20,7 +20,7 @@ rosrun raspimouse_control gen_dev_file.sh
 次に、同じ1枚目のウィンドウでシミュレータを起動します。
 
 ```
-roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
+roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch use_devfile:=true
 ```
 
 ![](./images/roslaunch_raspimouse_with_samplemaze.png)
