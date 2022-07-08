@@ -9,7 +9,6 @@ bash -exv -c "$(curl -sSfL https://git.io/raspimouse-sim-installer)"
 raspimouse_simのインストール後、以下のコマンドでシミュレータを起動します。
 
 ```
-rosrun raspimouse_control gen_dev_file.sh
 roslaunch raspimouse_gazebo raspimouse_with_samplemaze.launch
 ```
 
